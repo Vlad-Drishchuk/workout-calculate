@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Мої тренування</title>
+
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<header>
+  <h2>💪 Мої тренування</h2>
+  <button id="logout">Вийти</button>
+</header>
+
+<div class="container">
+
+  <div class="box">
+    <h3>➕ Додати вправу</h3>
+    <input id="exerciseName" placeholder="Назва вправи">
+    <button onclick="addExercise()">Додати</button>
+  </div>
+
+  <div class="box">
+    <h3>📅 Додати тренування</h3>
+
+    <select id="exerciseSelect"></select>
+    <input type="date" id="date">
+    <input type="number" id="sets" placeholder="Кількість підходів">
+
+    <button onclick="addWorkout()">Зберегти</button>
+  </div>
+
+  <div class="box">
+    <h3>📊 Прогрес</h3>
+    <canvas id="chart"></canvas>
+  </div>
+
+</div>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>

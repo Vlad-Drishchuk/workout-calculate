@@ -1,0 +1,60 @@
+* {
+  box-sizing: border-box;
+  font-family: system-ui;
+}
+
+body {
+  margin: 0;
+  background: #0f172a;
+  color: white;
+}
+
+.card {
+  max-width: 320px;
+  margin: 120px auto;
+  background: #020617;
+  padding: 25px;
+  border-radius: 16px;
+  text-align: center;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #020617;
+  padding: 15px;
+}
+
+.container {
+  padding: 15px;
+}
+
+.box {
+  background: #020617;
+  padding: 15px;
+  border-radius: 14px;
+  margin-bottom: 15px;
+}
+
+input, select {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  margin-bottom: 10px;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  background: #22c55e;
+  font-weight: bold;
+}
+
+button.secondary {
+  background: #334155;
+  color: white;
+}
